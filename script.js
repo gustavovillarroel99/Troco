@@ -38,7 +38,6 @@ function calcularTroco() {
     const valorTotal = precoProduto * quantidadeComprada
 
 
-    // Verifica se o dinheiro é suficiente
     if (dinheiroRecebido >= valorTotal) {
 
         const troco = dinheiroRecebido - valorTotal
